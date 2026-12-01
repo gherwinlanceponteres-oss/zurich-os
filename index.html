@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EEF4F7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Zurich OS">
+<title>Zurich Nutrition OS</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=(JSON.parse(localStorage.getItem('zurich_os_v1')||'{}').settings||{}).theme||'light';if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="logo" aria-hidden="true">Z</div>
+  <div class="brand">ZURICH <span>OS</span></div>
+  <div class="top-right" id="topDate"></div>
+</header>
+<nav class="subnav" id="subnav"></nav>
+<main id="view" aria-live="polite"></main>
+<div class="dots" id="dots" aria-hidden="true"></div>
+<nav class="tabbar" id="tabbar"></nav>
+<div id="splash" class="splash hidden"></div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="foods-db.js"></script>
+<script src="core.js"></script>
+<script src="food.js"></script>
+<script src="views.js"></script>
+</body>
+</html>
